@@ -1,0 +1,157 @@
+@font-face {
+    font-family: Medium;
+    src: url(./Medium.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    background-color: #222;
+    overflow-x: hidden;
+}
+#page1{
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+    background-color: #C4BCB3;
+    overflow-x: hidden;
+}
+#nav{
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    border-bottom: 1px solid #222
+}
+#nav h5{
+    font-size: 20px;
+    font-weight: 100;
+    width: 30%;
+}
+#nav img{
+    height: 1.5rem;
+    width: 30%;
+}
+#nav i{
+    width: 30%;
+    text-align: right;
+}
+
+#elem{
+    height: 380px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+}
+#elem1, #elem3 {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#elem2{
+    
+    width: 30%;
+    height: 100%;
+    border-right: 2px solid #595959;
+    padding: 20px 60px;
+    text-align: center;
+    border-left: 2px solid #595959;
+
+}
+
+#elem1 #elem-img{
+    height: 60%;
+    width: 100%;
+    overflow: hidden;
+    
+}
+#elem-img img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+#elem-img:hover img{
+    transform: scale(1.1);
+}
+#elem3 #elem-img{
+    height: 60%;
+    width: 100%;
+    overflow: hidden;
+}
+#elem1 h4{
+    margin-top: 20px;
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family: canopee;
+}
+#elem1 h4 span{
+    background-color: orangered;
+    color: #C4BCB3;
+    padding: 4px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 100;
+    margin-left: 10px;
+}
+#elem1 p{
+    font-family: Medium;
+    font-size: 1.1rem;
+    font-weight: 100;
+    color: #656565;
+}
+#elem3 h4{
+    margin-top: 20px;
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family: canopee;
+}
+#elem3 h4 span{
+    background-color: orangered;
+    color: #C4BCB3;
+    padding: 4px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 100;
+    margin-left: 10px;
+}
+#elem3 p{
+    font-family: Medium;
+    font-size: 1.1rem;
+    font-weight: 100;
+    color: #656565;
+}
+#elem2 h2{
+   font-family: Canopee;
+   font-size: 70px;
+   font-weight: 100;
+}
+#elem2 h3{
+    font-family: Medium;
+    font-weight: 100;
+    font-size: 40px;
+    margin: 20px 0;
+    opacity: .8;
+}
+#page1 h1{
+    font-family: canopee;
+    font-size: 560px;
+    background-color: #1C1C19;
+    color: #C4BCB3;
+    line-height: 500px;
+    font-weight: 100;
+    width: 96%;
+    margin-left: 2%;
+    letter-spacing: -25px;
+}
